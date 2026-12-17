@@ -4,7 +4,7 @@ git clone https://github.com/mod-playerbots/azerothcore-wotlk.git --branch Playe
 
 git clone https://github.com/NathanHandley/mod-ah-bot-plus.git --branch master server/modules/mod-ah-bot-plus
 git clone https://github.com/jrad7/mod-dungeon-clear.git --branch master server/modules/mod-dungeon-clear
-git clone https://github.com/ZhengPeiRu21/mod-individual-progression.git --branch master server/modules/mod-individual-progression
+git clone https://github.com/Grimfeather/mod-individual-progression.git --branch master server/modules/mod-individual-progression
 git clone https://github.com/Wishmaster117/mod-junk-to-gold.git --branch master server/modules/mod-junk-to-gold
 git clone https://github.com/Wishmaster117/mod-multibot-bridge.git --branch main server/modules/mod-multibot-bridge
 git clone https://github.com/mod-playerbots/mod-playerbots.git --branch master server/modules/mod-playerbots

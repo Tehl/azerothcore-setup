@@ -63,6 +63,8 @@ cp modules/mod-individual-progression/optional/sql/world/zz_optional_vanilla_tra
 7z e modules/mod-individual-progression/optional/dbc.7z -y -oenv/mpq *.mpq
 7z e modules/mod-individual-progression/optional/patch-V.7z -y -oenv/mpq *.mpq
 
+7z e modules/mod-individual-progression/required/core-update.7z -y -osrc/server/game/Battlegrounds/Zones Battleground*
+
 # Realmlist
 echo "UPDATE realmlist SET address='$APP_SERVER_IP';" > data/sql/custom/db_auth/realmlist.sql
 
