@@ -22,6 +22,9 @@ cp modules/mod-ah-bot-plus/conf/mod_ahbot.conf.dist env/dist/etc/modules/mod_ahb
 cp modules/mod-dungeon-clear/conf/mod_dungeon_clear.conf.dist env/dist/etc/modules/mod_dungeon_clear.conf.dist
 cp modules/mod-dungeon-clear/conf/mod_dungeon_clear.conf.dist env/dist/etc/modules/mod_dungeon_clear.conf
 
+cp modules/mod-forever-journal/conf/mod_forever_journal.conf.dist env/dist/etc/modules/mod_forever_journal.conf.dist
+cp modules/mod-forever-journal/conf/mod_forever_journal.conf.dist env/dist/etc/modules/mod_forever_journal.conf
+
 cp modules/mod-individual-progression/conf/individualProgression.conf.dist env/dist/etc/modules/individualProgression.conf.dist
 cp modules/mod-individual-progression/conf/individualProgression.conf.dist env/dist/etc/modules/individualProgression.conf
 
